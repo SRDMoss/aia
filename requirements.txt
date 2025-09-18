@@ -1,0 +1,12 @@
+flask
+nltk
+spacy
+textblob
+scikit-learn
+matplotlib
+numpy
+pandas
+tqdm
+regex
+beautifulsoup4
+gunicorn
